@@ -1,0 +1,2 @@
+angka x = 10;
+tulis y; // Error karena y belum ada

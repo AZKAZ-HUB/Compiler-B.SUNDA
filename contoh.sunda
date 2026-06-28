@@ -1,0 +1,12 @@
+teks pangwilujeng = "Sampurasun! Wilujeng sumping di SundaScript!";
+tulis pangwilujeng;
+
+angka peunteun = 60;
+tulis "Peunteun anjeun:";
+tulis peunteun;
+
+lamun (peunteun > 75) {
+    tulis "Wilujeng, anjeun lulus!";
+} atawa {
+    tulis "Hapunten, anjeun kedah ngulang (remedial).";
+}
